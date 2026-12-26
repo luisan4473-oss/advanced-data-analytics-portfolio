@@ -94,3 +94,39 @@ def pickup_time_features(pickup_at: pd.Series) -> pd.DataFrame:
         },
         index=pickup_at.index,
     )
+
+
+def hr_risk_group(d: pd.DataFrame) -> pd.Series:
+    """Rounded version of the three high-risk branches of the retention decision tree."""
+    disengaged = (d.satisfaction <= 0.47) & (d.projects <= 2) & d.evaluation.between(0.45, 0.57)
+    burned_out = (d.satisfaction <= 0.11) & (d.projects >= 3)
+    high_performers = (
+        (d.satisfaction > 0.7)
+        & (d.tenure_years >= 5)
+        & (d.evaluation > 0.8)
+        & (d.monthly_hours > 215)
+    )
+    return pd.Series(
+        np.select(
+            [disengaged, burned_out, high_performers],
+            ["Disengaged", "Burned out", "High performers"],
+            "Everyone else",
+        ),
+        index=d.index,
+    )
+
+
+def matches_tip_button(d: pd.DataFrame, percent: float) -> pd.Series:
+    """True when a card tip is exactly what a "`percent`% tip" button would charge.
+
+    Both meter vendors apply the percentage to the whole bill (fare, surcharges, taxes
+    and tolls). Vendor 1 then rounds down to 5 cents and vendor 2 rounds to the cent.
+    Everything is computed in cents to avoid floating-point surprises.
+    """
+    parts = ["fare_amount", "extra", "mta_tax", "improvement_surcharge", "tolls_amount"]
+    bill = (d[parts].sum(axis=1) * 100).round()
+    tip = (d["tip_amount"] * 100).round()
+    exact = (bill * percent / 100).round(4)
+    vendor_1 = tip == (exact // 5) * 5
+    vendor_2 = (tip - exact).abs() <= 0.5
+    return vendor_1.where(d["VendorID"] == 1, vendor_2) & (tip > 0)

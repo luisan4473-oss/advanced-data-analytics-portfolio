@@ -7,6 +7,6 @@ The datasets are course material, so they are not stored in this repository. Dow
 | `HR_capstone_dataset.csv` | Employee retention | `af8c4cede39f` |
 | `waze_dataset.csv` | Waze churn | `958330c53952` |
 | `tiktok_dataset.csv` | TikTok claims | `94512709a3fe` |
-| `2017_Yellow_Taxi_Trip_Data.csv` | Taxi fares | `252200044ec1` |
+| `2017_Yellow_Taxi_Trip_Data.csv` | Taxi fares, taxi tips | `252200044ec1` |
 
 Check a file with `sha256sum data/raw/<file>` (`shasum -a 256` on macOS). The unit tests use small made-up examples and run without these files.

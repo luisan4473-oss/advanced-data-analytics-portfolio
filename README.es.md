@@ -2,7 +2,7 @@
 
 **Luis** · Certificado Google Advanced Data Analytics · [English version](README.md)
 
-Cuatro proyectos que parten de los casos del certificado y hacen la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
+Cinco proyectos y un juego. Parten de los casos y datos del certificado, y hacen la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
 
 | Proyecto | Pregunta | Hallazgo principal |
 |---|---|---|
@@ -10,6 +10,15 @@ Cuatro proyectos que parten de los casos del certificado y hacen la pregunta que
 | [**2. Abandono en Waze**](projects/02-waze-churn) | ¿Se puede predecir qué usuarios se irán? | Contactar al 20% de los usuarios alcanza al 44% de los que abandonan, pero la mejor variable tiene un problema de tiempo |
 | [**3. Afirmaciones en TikTok**](projects/03-tiktok-claims) | ¿Un video afirma algo o da una opinión? | Un modelo con 100% de exactitud que no se debe usar, y la prueba que lo demuestra |
 | [**4. Tarifas de taxi en Nueva York**](projects/04-nyc-taxi-fares) | ¿Se puede cotizar antes del viaje? | Al quitar una fuga de información, el R² baja de 0.86 a 0.66. Un rango de precio honesto sí funciona |
+| [**5. Propinas en taxis**](projects/05-taxi-tips) (análisis propio) | ¿Quién decide la propina, el pasajero o la pantalla? | El 64% de las propinas con tarjeta coincide al centavo con un botón, y un centavo de redondeo puede engañar a un modelo |
+
+## Juega: ¿lo lanzarías?
+
+[![Primer caso del juego](docs/preview.jpg)](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/?lang=es)
+
+[**Abrir el juego**](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/?lang=es). Cinco propuestas de lanzamiento basadas en estos proyectos. Revisa la evidencia, prueba los modelos reales en tu navegador y decide con una probabilidad. Al final te evalúa como a un modelo: según qué tan calibrado está tu criterio.
+
+## Una mirada
 
 ![Horas y satisfacción de quienes se quedaron y se fueron](projects/01-employee-retention/figures/three_groups_of_leavers.png)
 

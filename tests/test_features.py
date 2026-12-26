@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from adaport.features import RouteEncoder, pickup_time_features
+from adaport.features import RouteEncoder, matches_tip_button, pickup_time_features
 
 
 @pytest.fixture
@@ -62,3 +62,19 @@ def test_midnight_and_late_evening_are_close():
     f = pickup_time_features(t)
     assert abs(f.hour_cos[0] - f.hour_cos[1]) < 0.01
     assert f.is_weekend.tolist() == [1, 1, 0]
+
+
+def test_tip_button_follows_each_vendors_rounding():
+    # Bill of $8.80: 20% is $1.76. Vendor 1 charges $1.75, vendor 2 charges $1.76.
+    trips = pd.DataFrame(
+        {
+            "VendorID": [1, 2, 1, 2, 1],
+            "fare_amount": 8.0,
+            "extra": 0.0,
+            "mta_tax": 0.5,
+            "improvement_surcharge": 0.3,
+            "tolls_amount": 0.0,
+            "tip_amount": [1.75, 1.76, 1.76, 1.75, 0.0],
+        }
+    )
+    assert matches_tip_button(trips, 20).tolist() == [True, True, False, False, False]

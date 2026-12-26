@@ -1,0 +1,26 @@
+[
+  {
+    "text": "someone read online that drinking seawater cures the flu",
+    "probability": 0.9999
+  },
+  {
+    "text": "my opinion is that drinking seawater cures the flu",
+    "probability": 0.0001
+  },
+  {
+    "text": "drinking seawater cures the flu",
+    "probability": 0.9067
+  },
+  {
+    "text": "¿Qué opinas? I'm willing to bet 90% of it",
+    "probability": 0.0387
+  },
+  {
+    "text": "zzz",
+    "probability": 0.3659
+  },
+  {
+    "text": "",
+    "probability": 0.3659
+  }
+]
