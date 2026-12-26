@@ -1,5 +1,14 @@
 # Data
 
+## Projects 8 to 10
+
+```bash
+python scripts/download_vehicles.py   # SRI, Ecuador: about 800 MB read, one 3 MB file saved
+python scripts/download_payments.py   # Montgomery County, Maryland, open data
+```
+
+Project 10 simulates its own data and needs no download.
+
 ## Project 7: telecom
 
 Two public files, not redistributed here:

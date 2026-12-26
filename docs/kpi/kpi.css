@@ -1,0 +1,37 @@
+main h1 { font-size: clamp(2.4rem, 7vw, 4.4rem); }
+main h2 { font-size: 1.5rem; margin-bottom: 12px; }
+main section { margin-top: 40px; }
+.lead { max-width: 60ch; margin-top: 16px; }
+.controls { display: grid; grid-template-columns: auto auto 1fr; gap: 16px 24px; margin-top: 32px; padding: 16px 0; position: sticky; top: 0; background: var(--page); z-index: 2; }
+.controls label { display: grid; gap: 6px; font-weight: 600; }
+.controls select { background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; min-height: 44px; }
+.controls input { width: 100%; min-height: 44px; margin: 0; accent-color: var(--ship-mark); }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; border-block: 1px solid var(--line); padding-block: 24px; }
+main .tiles { margin-top: 16px; }
+.tiles div { display: grid; gap: 4px; align-content: start; }
+.tiles strong { font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.1; letter-spacing: -0.02em; }
+.tiles small { font-size: 0.9375rem; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 0.9375rem; }
+.legend span::before { content: ""; display: inline-block; width: 18px; height: 3px; margin-right: 8px; vertical-align: middle; background: var(--c); }
+#chart svg { width: 100%; height: auto; display: block; }
+#chart text { fill: var(--muted); font-size: 13px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 12px 16px 12px 0; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-size: 0.9375rem; color: var(--muted); font-weight: 500; }
+.bad { color: var(--stop); font-weight: 700; }
+.good { color: var(--ship); font-weight: 700; }
+section .muted { margin-top: 12px; }
+#truth { margin-top: 16px; max-width: 65ch; min-height: 1.6em; }
+.note { margin-top: 48px; max-width: 70ch; font-size: 0.9375rem; }
+@media (max-width: 640px) {
+  .controls { grid-template-columns: 1fr 1fr; gap: 10px 16px; position: static; }
+  .controls .day { grid-column: 1 / -1; }
+  .controls select { width: 100%; }
+  .tiles { grid-template-columns: 1fr 1fr; }
+  .tiles div:first-child { grid-column: 1 / -1; }
+  #chart text { font-size: 16px; }
+  th, td { padding-right: 10px; font-size: 0.9375rem; white-space: normal; }
+  th:nth-child(2), td:nth-child(2) { display: none; }
+}
