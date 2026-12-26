@@ -2,7 +2,7 @@
 
 **Luis** · Google Advanced Data Analytics Certificate · [Versión en español](README.es.md)
 
-Six projects and a game. Most start from the certificate's business cases and data. All of them ask the question that comes after a good score: **can we trust it, and what should we do with it?**
+Seven projects and a game. Most start from the certificate's business cases and data. All of them ask the question that comes after a good score: **can we trust it, and what should we do with it?**
 
 | Project | Question | Main finding |
 |---|---|---|
@@ -12,6 +12,7 @@ Six projects and a game. Most start from the certificate's business cases and da
 | [**4. New York taxi fares**](projects/04-nyc-taxi-fares) | Can we quote a fare before the trip? | Removing a hidden leak lowers R² from 0.86 to 0.66. An honest price range still works |
 | [**5. Taxi tips**](projects/05-taxi-tips) (original analysis) | Who decides the tip, the passenger or the screen? | 64% of card tips match a button to the cent, and one cent of rounding can fool a model |
 | [**6. Income and sex in Ecuador**](projects/06-ecuador-income-gap) (original analysis) | Where does the income gap between women and men come from? | The average woman has 50 cents per dollar of the average man, mostly because of access to paid work |
+| [**7. Telecom retention offers**](projects/07-telecom-offers) (original analysis) | Who should get an offer, and when? | The risk list arrives late: churn jumps from 15% to 45% in two months, and a real experiment shows how hard it is to prove that an offer works |
 
 ## Play: would you ship it?
 
@@ -44,7 +45,7 @@ Each folder has a one-page **README** for decision makers and a **notebook** wit
 ```
 projects/       one folder per project: README, notebook, figures
 docs/           the game: a static page with no build step
-scripts/        downloads ENEMDU, exports the models for the game
+scripts/        downloads public data, exports the models for the game
 src/adaport/    shared code: loading, features, evaluation, plotting
 tests/          unit tests, including proof that the taxi features do not leak
 data/           where to get the datasets
@@ -65,6 +66,6 @@ python -m http.server -d docs   # the game, at http://localhost:8000
 
 The business cases and datasets of projects 1 to 5 come from the certificate. The companies' data for Waze and TikTok is synthetic, Salifort Motors is fictional, and the taxi trips are a sample of public New York City records. The course's solution notebooks are **not** included here. Where I compare against the course's approach, the text says so.
 
-Project 6 uses the official ENEMDU 2025 microdata of INEC, Ecuador's statistics office (CC BY 4.0).
+Project 7 uses Cell2Cell (Duke University) and the Orange Belgium churn experiment (Verhelst et al., CC BY-NC-ND). Project 6 uses the official ENEMDU 2025 microdata of INEC, Ecuador's statistics office (CC BY 4.0).
 
 Code under the [MIT license](LICENSE). The datasets are not part of this repository.

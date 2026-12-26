@@ -1,5 +1,16 @@
 # Data
 
+## Project 7: telecom
+
+Two public files, not redistributed here:
+
+- **Cell2Cell**: teaching case of the Teradata Center at Duke University, from a [public copy](https://github.com/janebunr/Cell2Cell). It has no explicit license.
+- **Orange Belgium**: Verhelst, Mercier, Shrestha and Bontempi, [original repository](https://github.com/TheoVerhelst/Churn-Uplift-Dataset-Paper), CC BY-NC-ND, for noncommercial use.
+
+```bash
+python scripts/download_churn.py
+```
+
 ## Project 6: ENEMDU
 
 This file is public (INEC, Ecuador, CC BY 4.0). Download it with:

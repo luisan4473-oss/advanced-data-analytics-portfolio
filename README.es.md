@@ -2,7 +2,7 @@
 
 **Luis** · Certificado Google Advanced Data Analytics · [English version](README.md)
 
-Seis proyectos y un juego. La mayoría parte de los casos y datos del certificado. Todos hacen la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
+Siete proyectos y un juego. La mayoría parte de los casos y datos del certificado. Todos hacen la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
 
 | Proyecto | Pregunta | Hallazgo principal |
 |---|---|---|
@@ -12,6 +12,7 @@ Seis proyectos y un juego. La mayoría parte de los casos y datos del certificad
 | [**4. Tarifas de taxi en Nueva York**](projects/04-nyc-taxi-fares) | ¿Se puede cotizar antes del viaje? | Al quitar una fuga de información, el R² baja de 0.86 a 0.66. Un rango de precio honesto sí funciona |
 | [**5. Propinas en taxis**](projects/05-taxi-tips) (análisis propio) | ¿Quién decide la propina, el pasajero o la pantalla? | El 64% de las propinas con tarjeta coincide al centavo con un botón, y un centavo de redondeo puede engañar a un modelo |
 | [**6. Ingreso y sexo en Ecuador**](projects/06-ecuador-income-gap/README.es.md) (análisis propio) | ¿De dónde sale la brecha de ingresos entre mujeres y hombres? | La mujer promedio tiene 50 centavos por cada dólar del hombre promedio, sobre todo por el acceso al trabajo pagado |
+| [**7. Ofertas de retención en telefonía**](projects/07-telecom-offers/README.es.md) (análisis propio) | ¿A quién darle una oferta y cuándo? | La lista de riesgo llega tarde: el churn salta de 15% a 45% en dos meses, y un experimento real muestra lo difícil que es probar que una oferta funciona |
 
 ## Juega: ¿lo lanzarías?
 
@@ -34,4 +35,4 @@ Cada carpeta tiene un **README** de una página para quien toma decisiones y un 
 
 ## Sobre los datos
 
-Los casos y los datos de los proyectos 1 a 5 vienen del certificado. Los de Waze y TikTok son sintéticos, Salifort Motors es una empresa ficticia y los viajes de taxi son una muestra de registros públicos de Nueva York. El proyecto 6 usa los microdatos oficiales de la ENEMDU 2025 del INEC (CC BY 4.0). Las soluciones oficiales del curso **no** están incluidas aquí. Donde comparo con el enfoque del curso, el texto lo indica.
+Los casos y los datos de los proyectos 1 a 5 vienen del certificado. Los de Waze y TikTok son sintéticos, Salifort Motors es una empresa ficticia y los viajes de taxi son una muestra de registros públicos de Nueva York. El proyecto 7 usa Cell2Cell (Universidad de Duke) y el experimento de Orange Bélgica (Verhelst y otros, CC BY-NC-ND). El proyecto 6 usa los microdatos oficiales de la ENEMDU 2025 del INEC (CC BY 4.0). Las soluciones oficiales del curso **no** están incluidas aquí. Donde comparo con el enfoque del curso, el texto lo indica.
