@@ -1,0 +1,27 @@
+# Portafolio de Análisis Avanzado de Datos
+
+**Luis** · Certificado Google Advanced Data Analytics · [English version](README.md)
+
+Cuatro proyectos que parten de los casos del certificado y hacen la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
+
+| Proyecto | Pregunta | Hallazgo principal |
+|---|---|---|
+| [**1. Retención de empleados**](projects/01-employee-retention) (proyecto final) | ¿Por qué se va la gente y quién sigue? | Tres reglas fáciles de leer encuentran al 92% de quienes se van, casi igual que un modelo complejo |
+| [**2. Abandono en Waze**](projects/02-waze-churn) | ¿Se puede predecir qué usuarios se irán? | Contactar al 20% de los usuarios alcanza al 44% de los que abandonan, pero la mejor variable tiene un problema de tiempo |
+| [**3. Afirmaciones en TikTok**](projects/03-tiktok-claims) | ¿Un video afirma algo o da una opinión? | Un modelo con 100% de exactitud que no se debe usar, y la prueba que lo demuestra |
+| [**4. Tarifas de taxi en Nueva York**](projects/04-nyc-taxi-fares) | ¿Se puede cotizar antes del viaje? | Al quitar una fuga de información, el R² baja de 0.86 a 0.66. Un rango de precio honesto sí funciona |
+
+![Horas y satisfacción de quienes se quedaron y se fueron](projects/01-employee-retention/figures/three_groups_of_leavers.png)
+
+## Habilidades
+
+- **Estadística:** pruebas de hipótesis, intervalos bootstrap, análisis de supervivencia, tamaño de muestra para pruebas A/B
+- **Machine learning:** regresión logística, árboles, random forest, gradient boosting, clasificación de texto, regresión por cuantiles con calibración conforme
+- **Criterio:** detección de fugas de información, revisión de datos imposibles, umbrales según costo, comparación con soluciones simples
+- **Ingeniería:** paquete de Python reutilizable, pruebas unitarias, integración continua, notebooks reproducibles
+
+Cada carpeta tiene un **README** de una página para quien toma decisiones y un **notebook** con el análisis completo (en inglés). Las instrucciones para ejecutarlo están en la [versión en inglés](README.md#run-it).
+
+## Sobre los datos
+
+Los casos y los datos vienen del certificado. Los de Waze y TikTok son sintéticos, Salifort Motors es una empresa ficticia y los viajes de taxi son una muestra de registros públicos de Nueva York. Las soluciones oficiales del curso **no** están incluidas aquí. Donde comparo con el enfoque del curso, el texto lo indica.
