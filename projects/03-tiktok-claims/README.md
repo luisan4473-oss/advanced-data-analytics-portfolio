@@ -1,6 +1,6 @@
 # Claims and opinions on TikTok
 
-[Full notebook](notebook.ipynb) · Text classification, model auditing, stress testing
+[Full notebook](notebook.ipynb) · [En español](README.es.md) · Text classification, model auditing, stress testing
 
 ## The answer in short
 

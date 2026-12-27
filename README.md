@@ -1,8 +1,54 @@
-# Advanced Data Analytics Portfolio
+# Data analysis that ends in a decision
 
-**Luis** · Google Advanced Data Analytics Certificate · [Versión en español](README.es.md)
+**Luis** · Data analytics in Ecuador · Google Advanced Data Analytics Certificate · [Versión en español](README.es.md)
 
-Ten projects and a game. Most start from the certificate's business cases and data. All of them ask the question that comes after a good score: **can we trust it, and what should we do with it?**
+I have worked with data in telecom, pharma and financial services. This portfolio has ten projects, a game and a live campaign board. Each project asks the question that comes after a good score: **can we trust it, and what should we do with it?**
+
+[**Visit the portfolio site**](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/) · [Campaign board](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/) · [Game](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/play/)
+
+| [![Campaign board](docs/board.jpg)](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/) | [![The game](docs/game.jpg)](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/play/) |
+|---|---|
+| **[How will the month end?](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/)** Move the day and see where each campaign is heading. Simulated data. | **[Would you ship it?](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/play/)** Judge five launch proposals with real models and get scored. |
+
+## Start with these three
+
+### [The retention list arrives too late](projects/07-telecom-offers)
+
+In a file of 51,047 phone customers, churn jumps from 15% to 45% between months nine and eleven. At month nine, a risk model flags almost nobody. The offer has to follow the calendar, and be tested with a control group.
+
+![Churn by months as a customer](projects/07-telecom-offers/figures/first_year_cliff.png)
+
+### [From one dollar to fifty cents](projects/06-ecuador-income-gap)
+
+For each dollar of labor income of the average man in Ecuador, the average woman has 50 cents. With the official survey, I follow where each cent goes. Most are lost before anyone sets a salary, in access to paid work.
+
+![Where the cents go](projects/06-ecuador-income-gap/figures/from_one_dollar.png)
+
+### [The perfect model that should not be used](projects/03-tiktok-claims)
+
+A text classifier reaches 100% accuracy. I took each sentence apart and found that it learned how sentences begin, not what they say.
+
+![Performance with each part of the sentence](projects/03-tiktok-claims/figures/framing_vs_statement.png)
+
+## All projects
+
+**From problems I have worked on**
+
+| Project | Question | Main finding |
+|---|---|---|
+| [**7. Telecom retention offers**](projects/07-telecom-offers) (original analysis) | Who should get an offer, and when? | The risk list arrives late: churn jumps from 15% to 45% in two months, and a real experiment shows how hard it is to prove that an offer works |
+| [**8. Car-buying seasons in Ecuador**](projects/08-vehicle-seasons) (original analysis) | When should a bank offer vehicle financing? | Of five popular seasons, only the end of the year holds. The last three days of each month bring 28% of purchases |
+| [**9. Supplier payments**](projects/09-supplier-payments) (original analysis) | How much cash will next month need? | Season, history and open invoices lower the error from 24% to 14% |
+| [**10. Campaign projection**](projects/10-campaign-projection) (simulated data) | On day 10, how will the month end? | Projecting each campaign finds 83% of the problems on day 10. [Try the board](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/) |
+
+**Questions I wanted to answer**
+
+| Project | Question | Main finding |
+|---|---|---|
+| [**6. Income and sex in Ecuador**](projects/06-ecuador-income-gap) (original analysis) | Where does the income gap between women and men come from? | The average woman has 50 cents per dollar of the average man, mostly because of access to paid work |
+| [**5. Taxi tips**](projects/05-taxi-tips) (original analysis) | Who decides the tip, the passenger or the screen? | 64% of card tips match a button to the cent, and one cent of rounding can fool a model |
+
+**Cases from the certificate**
 
 | Project | Question | Main finding |
 |---|---|---|
@@ -10,26 +56,13 @@ Ten projects and a game. Most start from the certificate's business cases and da
 | [**2. Waze churn**](projects/02-waze-churn) | Can we predict which users will leave? | Contacting 20% of users reaches 44% of churners, but the best predictor has a timing problem |
 | [**3. TikTok claims**](projects/03-tiktok-claims) | Is a video a claim or an opinion? | A 100% accurate model that should not be deployed, and the test that proves it |
 | [**4. New York taxi fares**](projects/04-nyc-taxi-fares) | Can we quote a fare before the trip? | Removing a hidden leak lowers R² from 0.86 to 0.66. An honest price range still works |
-| [**5. Taxi tips**](projects/05-taxi-tips) (original analysis) | Who decides the tip, the passenger or the screen? | 64% of card tips match a button to the cent, and one cent of rounding can fool a model |
-| [**6. Income and sex in Ecuador**](projects/06-ecuador-income-gap) (original analysis) | Where does the income gap between women and men come from? | The average woman has 50 cents per dollar of the average man, mostly because of access to paid work |
-| [**7. Telecom retention offers**](projects/07-telecom-offers) (original analysis) | Who should get an offer, and when? | The risk list arrives late: churn jumps from 15% to 45% in two months, and a real experiment shows how hard it is to prove that an offer works |
-| [**8. Car-buying seasons in Ecuador**](projects/08-vehicle-seasons) (original analysis) | When should a bank offer vehicle financing? | Of five popular seasons, only the end of the year holds. The last three days of each month bring 28% of purchases |
-| [**9. Supplier payments**](projects/09-supplier-payments) (original analysis) | How much cash will next month need? | Season, history and open invoices lower the error from 24% to 14% |
-| [**10. Campaign projection**](projects/10-campaign-projection) (simulated data) | On day 10, how will the month end? | Projecting each campaign finds 83% of the problems on day 10. [Try the board](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/) |
 
-## Play: would you ship it?
-
-[![First case of the game](docs/preview.jpg)](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/)
-
-[**Open the game**](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/). Five launch proposals built on these projects. Inspect the evidence, try the real models in your browser, and decide with a probability. At the end you are scored like a model: by how calibrated you are. Available in English and Spanish.
-
-## A look inside
-
-![Hours and satisfaction of employees who stayed and left](projects/01-employee-retention/figures/three_groups_of_leavers.png)
+The first group is inspired by my work but uses only public or simulated data, never a company's internal data.
 
 ## Skills shown
 
 - **Statistics:** survey design and weights, decomposition, hypothesis tests, bootstrap intervals, survival analysis, power analysis for A/B tests
+- **Forecasting:** seasonality tests, backtesting month by month, month-to-date projections, budgets with a reserve
 - **Machine learning:** logistic regression, decision trees, random forest, gradient boosting, text classification, quantile regression with conformal calibration
 - **Judgment:** leakage detection, data plausibility checks, cost-based thresholds, simple baselines, clear limits
 - **Engineering:** reusable Python package, unit tests, continuous integration, reproducible notebooks, models exported to the browser
@@ -47,7 +80,7 @@ Each folder has a one-page **README** for decision makers and a **notebook** wit
 
 ```
 projects/       one folder per project: README, notebook, figures
-docs/           the game and the campaign board: static pages with no build step
+docs/           the portfolio site, the game and the campaign board: static pages with no build step
 scripts/        downloads public data, exports the data of the game and the board
 src/adaport/    shared code: loading, features, evaluation, plotting
 tests/          unit tests, including proof that the taxi features do not leak
@@ -62,7 +95,7 @@ Requires Python 3.11 or later and the [data files](data/README.md).
 pip install -e ".[dev]"
 pytest
 jupyter notebook projects/
-python -m http.server -d docs   # the game, at http://localhost:8000
+python -m http.server -d docs   # the site, at http://localhost:8000
 ```
 
 ## About the data and the cases

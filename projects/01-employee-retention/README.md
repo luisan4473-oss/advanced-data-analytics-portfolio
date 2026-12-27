@@ -1,6 +1,6 @@
 # Employee retention at Salifort Motors
 
-**Capstone project** · [Full notebook](notebook.ipynb) · Classification, survival analysis, cost-based decisions
+**Capstone project** · [Full notebook](notebook.ipynb) · [En español](README.es.md) · Classification, survival analysis, cost-based decisions
 
 ## The answer in short
 

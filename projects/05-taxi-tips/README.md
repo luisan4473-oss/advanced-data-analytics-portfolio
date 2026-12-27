@@ -1,6 +1,6 @@
 # Who decides the tip: the passenger or the screen?
 
-**Original analysis** · [Full notebook](notebook.ipynb) · Data forensics, behavioral analysis, label auditing
+**Original analysis** · [Full notebook](notebook.ipynb) · [En español](README.es.md) · Data forensics, behavioral analysis, label auditing
 
 ## The answer in short
 

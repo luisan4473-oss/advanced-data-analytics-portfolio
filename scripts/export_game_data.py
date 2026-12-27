@@ -1,4 +1,4 @@
-"""Train the portfolio models and export what the web game needs to docs/data.json.
+"""Train the portfolio models and export what the web game needs to docs/play/data.json.
 
 The splits, models and settings are the ones used in the notebooks. Only model weights
 and aggregated results are exported, never rows of the original datasets.
@@ -22,7 +22,7 @@ from adaport.data import load_hr, load_tiktok, load_waze
 from adaport.evaluation import best_threshold, expected_cost
 from adaport.features import hr_risk_group
 
-OUT = Path(__file__).resolve().parents[1] / "docs" / "data.json"
+OUT = Path(__file__).resolve().parents[1] / "docs" / "play" / "data.json"
 PARITY = Path(__file__).resolve().parents[1] / "tests" / "text_model_cases.json"
 
 PARITY_TEXTS = [

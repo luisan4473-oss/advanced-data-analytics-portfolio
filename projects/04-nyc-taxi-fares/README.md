@@ -1,6 +1,6 @@
 # New York taxi fares
 
-[Full notebook](notebook.ipynb) · Regression, leakage-free features, prediction intervals
+[Full notebook](notebook.ipynb) · [En español](README.es.md) · Regression, leakage-free features, prediction intervals
 
 ## The answer in short
 

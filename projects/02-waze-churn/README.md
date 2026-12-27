@@ -1,6 +1,6 @@
 # User churn at Waze
 
-[Full notebook](notebook.ipynb) · Hypothesis testing, model comparison, experiment design
+[Full notebook](notebook.ipynb) · [En español](README.es.md) · Hypothesis testing, model comparison, experiment design
 
 ## The answer in short
 

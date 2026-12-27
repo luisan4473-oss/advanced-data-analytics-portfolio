@@ -16,9 +16,9 @@ pytestmark = pytest.mark.skipif(shutil.which("node") is None, reason="needs Node
 def run_js(expression: str):
     code = f"""
       import {{ readFileSync }} from "node:fs";
-      const js = readFileSync("docs/model.js", "utf8");
+      const js = readFileSync("docs/play/model.js", "utf8");
       const m = await import("data:text/javascript," + encodeURIComponent(js));
-      const data = JSON.parse(readFileSync("docs/data.json", "utf8"));
+      const data = JSON.parse(readFileSync("docs/play/data.json", "utf8"));
       console.log(JSON.stringify({expression}));
     """
     done = subprocess.run(
