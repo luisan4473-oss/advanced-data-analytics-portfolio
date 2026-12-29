@@ -17,6 +17,7 @@ Its data are internal and are not used here. This is a new, independent test of 
 ## What I found
 
 - **November is 15% above the months around it**, every year. March, December on the Coast and May in the Highlands do not stand out. February is low for cars above $40,000.
+- **It holds for people, not only for companies.** Companies buy about one in five of these cars. Without them, November is still 13% higher, but November and December together are not clearly above the rest.
 - **The strongest March was a tax.** In March 2024 purchases rose 67% before a VAT increase. Including that year would create a false season of +11%.
 - **The calendar helps little to forecast.** It reduces the error from 7.9% to 6.9%.
 
@@ -30,6 +31,6 @@ Its data are internal and are not used here. This is a new, independent test of 
 
 ## Limits
 
-These are all private buyers in the country, and one bank's customers can behave differently. The data do not show credit, children or how often a person renews a vehicle.
+These are all cars for private use in the country, and one bank's customers can behave differently. The data do not show credit, children or how often a person renews a vehicle.
 
 **Data:** [SRI, new vehicle records](https://www.sri.gob.ec/datasets), 2018 to October 2026. The calculations are my own and do not represent SRI or Diners Club. To download: `python scripts/download_vehicles.py`.

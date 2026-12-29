@@ -2,7 +2,8 @@ html[lang="en"] [lang="es"], html[lang="es"] [lang="en"] { display: none; }
 main h1 { max-width: 13ch; margin-top: 32px; font-size: clamp(2.7rem, 9vw, 6rem); }
 .lead { max-width: 56ch; margin-top: 24px; font-size: 1.1875rem; }
 main > h2 { margin-top: 72px; font-size: 1.75rem; }
-main a { color: inherit; }
+main a, header a { color: inherit; }
+header a { text-decoration: none; }
 .try { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 56px; }
 .try a { text-decoration: none; }
 .try img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }

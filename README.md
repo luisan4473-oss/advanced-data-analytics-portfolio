@@ -1,8 +1,10 @@
 # Data analysis that ends in a decision
 
-**Luis** · Data analytics in Ecuador · Google Advanced Data Analytics Certificate · [Versión en español](README.es.md)
+**[Luis Figueroa](https://github.com/luisan4473-oss)** · Data analytics in Ecuador · Google Advanced Data Analytics Certificate · [Versión en español](README.es.md)
 
-I have worked with data in telecom, pharma and financial services. This portfolio has ten projects, a game and a live campaign board. Each project asks the question that comes after a good score: **can we trust it, and what should we do with it?**
+[![tests](https://github.com/luisan4473-oss/advanced-data-analytics-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/luisan4473-oss/advanced-data-analytics-portfolio/actions/workflows/tests.yml)
+
+I have worked with data in telecom, pharma and financial services. This portfolio has ten projects, a game and an interactive campaign board. Each project asks the question that comes after a good score: **can we trust it, and what should we do with it?**
 
 [**Visit the portfolio site**](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/) · [Campaign board](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/) · [Game](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/play/)
 
@@ -14,7 +16,7 @@ I have worked with data in telecom, pharma and financial services. This portfoli
 
 ### [The retention list arrives too late](projects/07-telecom-offers)
 
-In a file of 51,047 phone customers, churn jumps from 15% to 45% between months nine and eleven. At month nine, a risk model flags almost nobody. The offer has to follow the calendar, and be tested with a control group.
+In a file of 51,047 phone customers, churn jumps from 15% to 45% between months nine and eleven. The file has more churners than real life, but the jump is what matters. At month nine, a risk model flags almost nobody. The offer has to follow the calendar, and be tested with a control group.
 
 ![Churn by months as a customer](projects/07-telecom-offers/figures/first_year_cliff.png)
 
@@ -66,6 +68,7 @@ The first group is inspired by my work but uses only public or simulated data, n
 - **Machine learning:** logistic regression, decision trees, random forest, gradient boosting, text classification, quantile regression with conformal calibration
 - **Judgment:** leakage detection, data plausibility checks, cost-based thresholds, simple baselines, clear limits
 - **Engineering:** reusable Python package, unit tests, continuous integration, reproducible notebooks, models exported to the browser
+- **Tools:** Python, pandas, scikit-learn, statsmodels, SciPy, matplotlib, Jupyter, pytest, Git, GitHub Actions, JavaScript
 
 ## How each project is organized
 

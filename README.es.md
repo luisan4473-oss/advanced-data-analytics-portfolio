@@ -1,8 +1,10 @@
 # Análisis de datos que termina en una decisión
 
-**Luis** · Análisis de datos en Ecuador · Certificado Google Advanced Data Analytics · [English version](README.md)
+**[Luis Figueroa](https://github.com/luisan4473-oss)** · Análisis de datos en Ecuador · Certificado Google Advanced Data Analytics · [English version](README.md)
 
-He trabajado con datos en telefonía, farmacéutica y servicios financieros. Este portafolio tiene diez proyectos, un juego y un tablero de campañas. Cada proyecto hace la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
+[![tests](https://github.com/luisan4473-oss/advanced-data-analytics-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/luisan4473-oss/advanced-data-analytics-portfolio/actions/workflows/tests.yml)
+
+He trabajado con datos en telefonía, farmacéutica y servicios financieros. Este portafolio tiene diez proyectos, un juego y un tablero interactivo de campañas. Cada proyecto hace la pregunta que viene después de un buen resultado: **¿podemos confiar en él y qué hacemos con él?**
 
 [**Visitar la página del portafolio**](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/?lang=es) · [Tablero de campañas](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/kpi/?lang=es) · [Juego](https://luisan4473-oss.github.io/advanced-data-analytics-portfolio/play/?lang=es)
 
@@ -14,7 +16,7 @@ He trabajado con datos en telefonía, farmacéutica y servicios financieros. Est
 
 ### [La lista de retención llega tarde](projects/07-telecom-offers/README.es.md)
 
-En una base de 51.047 clientes de telefonía, el churn salta de 15% a 45% entre los meses nueve y once. En el mes nueve, un modelo de riesgo casi no señala a nadie. La oferta debe seguir el calendario y probarse con un grupo de control.
+En una base de 51.047 clientes de telefonía, el churn salta de 15% a 45% entre los meses nueve y once. La base tiene más clientes que se van que la vida real, pero lo importante es el salto. En el mes nueve, un modelo de riesgo casi no señala a nadie. La oferta debe seguir el calendario y probarse con un grupo de control.
 
 ![Churn según los meses como cliente](projects/07-telecom-offers/figures/first_year_cliff.png)
 
@@ -55,7 +57,7 @@ Un clasificador de texto llega a 100% de exactitud. Separé las partes de cada f
 | [**1. Retención de empleados**](projects/01-employee-retention/README.es.md) (proyecto final) | ¿Por qué se va la gente y quién sigue? | Tres reglas fáciles de leer encuentran al 92% de quienes se van, casi igual que un modelo complejo |
 | [**2. Abandono en Waze**](projects/02-waze-churn/README.es.md) | ¿Se puede predecir qué usuarios se irán? | Contactar al 20% de los usuarios alcanza al 44% de los que abandonan, pero la mejor variable tiene un problema de tiempo |
 | [**3. Afirmaciones en TikTok**](projects/03-tiktok-claims/README.es.md) | ¿Un video afirma algo o da una opinión? | Un modelo con 100% de exactitud que no se debe usar, y la prueba que lo demuestra |
-| [**4. Tarifas de taxi en Nueva York**](projects/04-nyc-taxi-fares/README.es.md) | ¿Se puede cotizar antes del viaje? | Al quitar una fuga de información, el R² baja de 0.86 a 0.66. Un rango de precio honesto sí funciona |
+| [**4. Tarifas de taxi en Nueva York**](projects/04-nyc-taxi-fares/README.es.md) | ¿Se puede cotizar antes del viaje? | Al quitar una fuga de información, el R² baja de 0,86 a 0,66. Un rango de precio honesto sí funciona |
 
 El primer grupo se inspira en mi trabajo, pero usa solo datos públicos o simulados, nunca datos internos de una empresa.
 
@@ -66,6 +68,7 @@ El primer grupo se inspira en mi trabajo, pero usa solo datos públicos o simula
 - **Machine learning:** regresión logística, árboles, random forest, gradient boosting, clasificación de texto, regresión por cuantiles con calibración conforme
 - **Criterio:** detección de fugas de información, revisión de datos imposibles, umbrales según costo, comparación con soluciones simples
 - **Ingeniería:** paquete de Python reutilizable, pruebas unitarias, integración continua, notebooks reproducibles
+- **Herramientas:** Python, pandas, scikit-learn, statsmodels, SciPy, matplotlib, Jupyter, pytest, Git, GitHub Actions, JavaScript
 
 Cada carpeta tiene un **README** de una página para quien toma decisiones y un **notebook** con el análisis completo (en inglés). Las instrucciones para ejecutarlo están en la [versión en inglés](README.md#run-it).
 

@@ -17,6 +17,7 @@ Sus datos son internos y no se usan aquí. Esta es una prueba nueva e independie
 ## Lo que encontré
 
 - **Noviembre está 15% por encima de los meses cercanos**, todos los años. Marzo, diciembre en la Costa y mayo en la Sierra no destacan. Febrero es bajo para los autos de más de $40.000.
+- **Se cumple en las personas, no solo en las empresas.** Las empresas compran cerca de uno de cada cinco de estos autos. Sin ellas, noviembre sigue 13% más alto, pero noviembre y diciembre juntos no destacan con claridad.
 - **El marzo más fuerte fue por un impuesto.** En marzo de 2024 las compras subieron 67% antes del alza del IVA. Incluir ese año crearía una falsa temporada de +11%.
 - **El calendario ayuda poco a pronosticar.** Baja el error de 7,9% a 6,9%.
 
@@ -30,6 +31,6 @@ Sus datos son internos y no se usan aquí. Esta es una prueba nueva e independie
 
 ## Límites
 
-Son todos los compradores particulares del país, y los clientes de un banco pueden comportarse distinto. Los datos no muestran si hubo crédito, si hay hijos ni cada cuánto una persona renueva su vehículo.
+Son todos los autos de uso particular del país, y los clientes de un banco pueden comportarse distinto. Los datos no muestran si hubo crédito, si hay hijos ni cada cuánto una persona renueva su vehículo.
 
 **Datos:** [SRI, vehículos nuevos](https://www.sri.gob.ec/datasets), de 2018 a octubre de 2026. Los cálculos son propios y no representan al SRI ni a Diners Club. Para descargarlos: `python scripts/download_vehicles.py`.

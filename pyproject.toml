@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "adaport"
 version = "1.0.0"
+authors = [{ name = "Luis Figueroa" }]
 description = "Shared code for the Advanced Data Analytics portfolio"
 requires-python = ">=3.11"
 dependencies = [
@@ -12,6 +13,7 @@ dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",
     "scikit-learn>=1.5",
+    "scipy>=1.12",
     "statsmodels>=0.14.2",
 ]
 

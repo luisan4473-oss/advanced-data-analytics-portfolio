@@ -345,6 +345,9 @@ function result(L) {
 function render() {
   const L = TEXT[state.lang];
   document.documentElement.lang = state.lang;
+  const home = document.querySelector("header > a");
+  home.textContent = state.lang === "es" ? "Portafolio" : "Portfolio";
+  home.search = `lang=${state.lang}`;
   document.title = L.title;
   for (const b of document.querySelectorAll("[data-lang]")) b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang));
   document.getElementById("progress").replaceChildren(

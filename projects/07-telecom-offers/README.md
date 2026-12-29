@@ -11,6 +11,7 @@ Predicting who will leave is the easy part. The profitable offer depends on thre
 ## What I found
 
 - **The risk list arrives late.** Churn goes from 15% at nine months to 45% at eleven. At nine months, only 1% of customers on a first handset are on the model's list of the riskiest 20%. A calendar rule works better for upgrades.
+- **The file exaggerates the level, not the jump.** It has extra churners, as teaching data often does. At a realistic 2% of churn a month, the jump would be from about 0.9% to 3.9%.
 - **Gifts rarely pay.** Even for the riskiest 10%, an offer that saves one in five leavers can cost about $6.50 per customer contacted.
 - **An upgrade seems to buy a year, not loyalty.** Customers with a recent handset have 43% lower odds of leaving, and the difference fades in about a year.
 - **The real experiment was too small.** Orange Belgium's offer reduced churn from 3.6% to 3.4%, a difference that may be chance. A reliable answer needed about 140,000 customers, not 11,896.
