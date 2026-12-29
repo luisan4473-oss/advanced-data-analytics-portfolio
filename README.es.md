@@ -1,6 +1,6 @@
 # Análisis de datos que termina en una decisión
 
-**[Luis Figueroa](https://github.com/luisan4473-oss)** · Análisis de datos en Ecuador · Certificado Google Advanced Data Analytics · [English version](README.md)
+**[Luis Figueroa](https://github.com/luisan4473-oss)** · Análisis de datos en Ecuador · [Certificado Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/L8Z91NNDC7IV) · [LinkedIn](https://www.linkedin.com/in/luis-figueroa-240b14271/) · [English version](README.md)
 
 [![tests](https://github.com/luisan4473-oss/advanced-data-analytics-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/luisan4473-oss/advanced-data-analytics-portfolio/actions/workflows/tests.yml)
 

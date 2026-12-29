@@ -8,7 +8,7 @@ export const TEXT = {
     twist:
       "You answer with a probability, not a yes or no. At the end you are scored the way we score a model: by how well your confidence matches reality.",
     start: "Open the first case",
-    by: "Built on the real models of Luis's data analytics portfolio",
+    by: "Built on the real models of Luis Figueroa's data analytics portfolio",
     repo: "See the portfolio",
     of: (i, n) => `Case ${i} of ${n}`,
     proposal: "The proposal",
@@ -154,7 +154,7 @@ export const TEXT = {
     twist:
       "No respondes sí o no, sino con una probabilidad. Al final te evaluamos como a un modelo: según cuánto se parece tu confianza a la realidad.",
     start: "Abrir el primer caso",
-    by: "Hecho con los modelos reales del portafolio de análisis de datos de Luis",
+    by: "Hecho con los modelos reales del portafolio de análisis de datos de Luis Figueroa",
     repo: "Ver el portafolio",
     of: (i, n) => `Caso ${i} de ${n}`,
     proposal: "La propuesta",
